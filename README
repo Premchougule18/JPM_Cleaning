@@ -1,0 +1,63 @@
+# JPM Stock Data Analysis using Pandas & NumPy
+
+## 📌 Project Overview
+This project analyzes **JPMorgan Chase (JPM) stock market data** using **Python, Pandas, and NumPy**.  
+The dataset is loaded from a CSV file (`JPM.csv`) and multiple data analysis operations are performed such as:
+
+- Checking data types
+- Handling dates
+- Finding missing values
+- Calculating daily returns
+- Highest & lowest closing prices
+- Top 5 highest volume trading days
+- 7-day moving average
+- Monthly average closing prices
+- Stock volatility analysis
+- Saving cleaned dataset
+
+---
+
+## 📂 Dataset Used
+- **File Name:** `JPM.csv`
+- Contains stock price data like:
+
+| Column Name | Description |
+|------------|-------------|
+| Date | Trading date |
+| Open | Opening price |
+| High | Highest price |
+| Low | Lowest price |
+| Close | Closing price |
+| Volume | Number of shares traded |
+
+---
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+
+---
+
+## 📊 Operations Performed
+
+### 1️⃣ Load CSV File
+Reads stock market dataset using Pandas.
+
+### 2️⃣ View First Rows
+Displays first 5 rows of dataset.
+
+### 3️⃣ Check Data Types
+Checks each column datatype.
+
+### 4️⃣ Convert Date Column
+Converts `Date` column into datetime format and sets as index.
+
+### 5️⃣ Missing Values Check
+Finds null values in dataset.
+
+### 6️⃣ Daily Return Calculation
+Formula:
+
+```python
+(Close - Open) / Open
